@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-20T08:17:53Z",
+ "updatedAt": "2026-11-26T09:19:00Z",
  "source": "leaguepedia",
  "matches": [
   {
@@ -572,6 +572,11 @@
   }
  ],
  "roster": [
+  {
+   "id": "Zeus",
+   "name": "Choi Woo-je",
+   "role": "Top"
+  },
   {
    "id": "Oner",
    "name": "Mun Hyeon-jun",
