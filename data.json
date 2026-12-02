@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-26T09:19:00Z",
+ "updatedAt": "2026-12-02T22:34:43Z",
  "source": "leaguepedia",
  "matches": [
   {
-   "dt": "2026-12-05T18:00:00Z",
+   "dt": "2026-12-05T18:30:00Z",
    "opp": "Movistar KOI",
    "event": "2026 Red Bull League of Its Own",
    "bo": 1,
@@ -11,7 +11,7 @@
    "o": null
   },
   {
-   "dt": "2026-12-05T17:00:00Z",
+   "dt": "2026-12-05T17:30:00Z",
    "opp": "G2 Esports",
    "event": "2026 Red Bull League of Its Own",
    "bo": 1,
@@ -19,7 +19,7 @@
    "o": null
   },
   {
-   "dt": "2026-12-05T16:00:00Z",
+   "dt": "2026-12-05T16:30:00Z",
    "opp": "Karmine Corp",
    "event": "2026 Red Bull League of Its Own",
    "bo": 1,
